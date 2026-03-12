@@ -1,2 +1,1 @@
-# eshop-dsl-dotnet
-eShop DSL (.NET)
+# eShop DSL (.NET)
